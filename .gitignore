@@ -1,0 +1,13 @@
+# Node
+backend/node_modules/
+npm-debug.log*
+
+# Dart
+dart_pos/.dart_tool/
+dart_pos/build/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
